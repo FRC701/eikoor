@@ -16,4 +16,13 @@ public final class Constants {
   public static class OperatorConstants {
     public static final int kDriverControllerPort = 0;
   }
+public static class IntakeConstants {
+  public static final int kTrisketMotor1=1;
+  public static final int kTrisketMotor2=2;
+  public static final int kTrisketMotor3=1234567890;
 }
+public static class ShooterConstants {
+  public static final int kTrisketShooter1=3;
+  public static final int kTrisketShooter2=3;
+}
+} 
