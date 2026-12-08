@@ -16,7 +16,6 @@ private TalonFX TrisketMotor;
   public Climber() {
   TrisketMotor = new TalonFX(Constants.IntakeConstants.kTrisketMotor1);
   TrisketMotor = new TalonFX(Constants.IntakeConstants.kTrisketMotor2);
-  TrisketMotor = new
   }
   public void spinTrisketMotor() {
     TrisketMotor.setVoltage(99);

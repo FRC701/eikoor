@@ -12,19 +12,20 @@ import frc.robot.subsystems.Shooter;
 // information, see:
 // https://docs.wpilib.org/en/stable/docs/software/commandbased/convenience-features.html
 public class NewAndImprovedInstantCommand extends InstantCommand {
-  Shooter mShooter;
+  Shooter mShooter1;
+  Shooter mShooter2;
   
     public NewAndImprovedInstantCommand(Shooter TrisketShooter1, Shooter TrisketShooter2) {
-      mShooter = TrisketShooter1;
-      mShooter = TrisketShooter2;
+      mShooter1 = TrisketShooter1;
+      mShooter2 = TrisketShooter2;
 
-      addRequirements(mShooter);
+      addRequirements(mShooter1, mShooter2);
       // Use addRequirements() here to declare subsystem dependencies.
     }
   
     // Called when the command is initially scheduled.
     @Override
     public void initialize() {
-      mShooter.m_ShooterState = ShooterState.S_Shoot;
+      
   }
 }

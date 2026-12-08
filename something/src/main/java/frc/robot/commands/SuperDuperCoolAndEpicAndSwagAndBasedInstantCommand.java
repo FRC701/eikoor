@@ -10,17 +10,20 @@ import edu.wpi.first.wpilibj2.command.InstantCommand;
 // information, see:
 // https://docs.wpilib.org/en/stable/docs/software/commandbased/convenience-features.html
 public class SuperDuperCoolAndEpicAndSwagAndBasedInstantCommand extends InstantCommand {
-  Shooter mShooter;
+  private static final Shooter TrisketShooter1 = null;
+    Shooter mShooter;
+  
+    public SuperDuperCoolAndEpicAndSwagAndBasedInstantCommand(Shooter mShooter) {
+      mShooter = TrisketShooter1;
 
-  public SuperDuperCoolAndEpicAndSwagAndBasedInstantCommand() {
-    
-
+  }
   public SuperDuperCoolAndEpicAndSwagAndBasedInstantCommand() {
     // Use addRequirements() here to declare subsystem dependencies.
     addRequirements(mShooter);
   }
-
   // Called when the command is initially scheduled.
   @Override
-  public void initialize() {}
-}
+  public void initialize() {
+    mShooter.ShootTrisketMotor();
+  }
+  }
