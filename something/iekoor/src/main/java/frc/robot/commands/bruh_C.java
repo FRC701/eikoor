@@ -5,17 +5,24 @@
 package frc.robot.commands;
 
 import edu.wpi.first.wpilibj2.command.Command;
+import frc.robot.subsystems.aleufyldsi;
 
 /* You should consider using the more terse Command factories API instead https://docs.wpilib.org/en/stable/docs/software/commandbased/organizing-command-based.html#defining-commands */
-public class bruh extends Command {
+public class bruh_C extends Command {
+  aleufyldsi mAleufyldsi;
   /** Creates a new bruh. */
-  public bruh() {
+  public bruh_C(aleufyldsi subAleufyldsi) {
+    mAleufyldsi = subAleufyldsi;
+  
+    addRequirements(mAleufyldsi);
     // Use addRequirements() here to declare subsystem dependencies.
   }
 
   // Called when the command is initially scheduled.
   @Override
-  public void initialize() {}
+  public void initialize() {
+    mAleufyldsi.spinMooootor();
+  }
 
   // Called every time the scheduler runs while the command is scheduled.
   @Override

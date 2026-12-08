@@ -4,6 +4,8 @@
 
 package frc.robot;
 
+import com.ctre.phoenix6.hardware.TalonFX;
+
 /**
  * The Constants class provides a convenient place for teams to hold robot-wide numerical or boolean
  * constants. This class should not be used for any other purpose. All constants should be declared
@@ -16,4 +18,13 @@ public final class Constants {
   public static class OperatorConstants {
     public static final int kDriverControllerPort = 0;
   }
+  public static class ShootityConstants {
+  public static final int Mority_1 = 0;
+ public static final int Mority_2 = 21;
+    }
+  public static class aleufyldsiConstants { 
+ public static final int Mooootor_1 = 12;
+ public static final int Mooootor_2 = 45;
+}
+
 }
