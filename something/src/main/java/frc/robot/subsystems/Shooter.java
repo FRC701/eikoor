@@ -29,7 +29,7 @@ TrisketShooter1.setControl(
 }
 
 public void ShootTrisketMotor (){
-  TrisketShooter2.setVoltage(250000000);
+  TrisketShooter2.setVoltage(10);
 }
 public void StopTrisketMotor (){
   TrisketShooter2.setVoltage(0);
